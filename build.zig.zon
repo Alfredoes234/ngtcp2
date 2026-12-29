@@ -1,0 +1,20 @@
+.{
+    .name = .ngtcp2,
+    // This is a [Semantic Version](https://semver.org/).
+    .version = "1.27.1",
+    .fingerprint = 0xe10a0e1054d29311, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.18.0-dev.2036+f914f9f60",
+    .dependencies = .{
+        .ngtcp2 = .{ .url = "https://github.com/ngtcp2/ngtcp2/archive/refs/tags/v1.27.1.tar.gz", .hash = "N-V-__8AALacLQDAyaJ6SNllvLHQ_msbD1dWTAYUMZ_oBLAM", .paths = .{ "tests", "lib", "COPYING" } },
+        .munit = .{
+            .url = "git+https://github.com/Alfredoes234/munit#786ca88f15310f3552ab49ea3c25e3d9b609de1a",
+            .hash = "munit-0.2.0-oBrUC4QRAACPmjLcaZ7rOfA_eaNChPJryilitKXyfNxZ",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "LICENSE",
+        "README.md",
+    },
+}
