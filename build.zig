@@ -34,6 +34,7 @@ pub fn build(b: *std.Build) void {
 
     // Where to search for header files
     lib.root_module.addIncludePath(upstream.path("lib"));
+    lib.root_module.addIncludePath(upstream.path("lib/includes"));
 
     // Add library common files
     lib.root_module.addCSourceFiles(.{
@@ -61,6 +62,7 @@ pub fn build(b: *std.Build) void {
     // Search for header files from tests & lib directory
     ngtcp2_test.root_module.addIncludePath(upstream.path("tests"));
     ngtcp2_test.root_module.addIncludePath(upstream.path("lib"));
+    lib.root_module.addIncludePath(upstream.path("lib/includes"));
 
     // Get the C source files from the upstream root
     ngtcp2_test.root_module.addCSourceFiles(.{
