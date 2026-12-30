@@ -1,5 +1,6 @@
 # ngtcp2
-[ngtcp2](https://github.com/ngtcp2/ngtcp2) packaged for the [zig](https://ziglang.org/).
+
+[ngtcp2](https://github.com/ngtcp2/ngtcp2) packaged for the [zig](https://ziglang.org/). It's a bring your own TLS solution by itself but there's [helper libaries](https://github.com/ngtcp2/ngtcp2/tree/main/crypto) that can be used.
 
 ## Usage
 
