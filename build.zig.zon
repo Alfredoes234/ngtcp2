@@ -5,9 +5,9 @@
     .fingerprint = 0xe10a0e1054d29311, // Changing this has security and trust implications.
     .minimum_zig_version = "0.18.0-dev.2036+f914f9f60",
     .dependencies = .{
-        .ngtcp2 = .{ 
-            .url = "https://github.com/ngtcp2/ngtcp2/archive/refs/tags/v1.27.1.tar.gz", 
-            .hash = "N-V-__8AALacLQDAyaJ6SNllvLHQ_msbD1dWTAYUMZ_oBLAM", 
+        .ngtcp2 = .{
+            .url = "https://github.com/ngtcp2/ngtcp2/releases/download/v1.27.1/ngtcp2-1.27.1.tar.gz",
+            .hash = "N-V-__8AAL0jMQDzXLTZlK37MnmVvg7vGhgWVpHa-FRkBPEj",
             .paths = .{ 
                 "tests", 
                 "lib", 
